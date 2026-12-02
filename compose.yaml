@@ -1,0 +1,40 @@
+name: nextcode
+services:
+  forgejo:
+    image: codeberg.org/forgejo/forgejo:17.0.2-rootless@sha256:39362ab93a94c0c9b8b330d2a877ddbb3f02fa8c0cba1b8d686d437b39f36a04
+    restart: unless-stopped
+    environment:
+      FORGEJO____APP_NAME: NextCode
+      FORGEJO__database__DB_TYPE: sqlite3
+      FORGEJO__database__PATH: /var/lib/gitea/data/forgejo.db
+      FORGEJO__server__ROOT_URL: ${NEXTCODE_ROOT_URL:-http://127.0.0.1:8220/}
+      FORGEJO__server__DOMAIN: ${NEXTCODE_DOMAIN:-127.0.0.1}
+      FORGEJO__server__SSH_DOMAIN: ${NEXTCODE_SSH_DOMAIN:-127.0.0.1}
+      FORGEJO__server__SSH_PORT: ${NEXTCODE_SSH_PORT:-2224}
+      FORGEJO__server__SSH_LISTEN_PORT: 2222
+      FORGEJO__server__START_SSH_SERVER: 'true'
+      FORGEJO__security__INSTALL_LOCK: 'true'
+      FORGEJO__service__DISABLE_REGISTRATION: 'true'
+      FORGEJO__service__REQUIRE_SIGNIN_VIEW: 'true'
+      FORGEJO__repository__DEFAULT_PRIVATE: private
+      FORGEJO__actions__ENABLED: 'false'
+      FORGEJO__mailer__ENABLED: 'false'
+    ports:
+      - '${NEXTCODE_BIND_ADDRESS:-127.0.0.1}:${NEXTCODE_HTTP_PORT:-8220}:3000'
+      - '${NEXTCODE_BIND_ADDRESS:-127.0.0.1}:${NEXTCODE_SSH_PORT:-2224}:2222'
+    volumes:
+      - forgejo-data:/var/lib/gitea
+      - forgejo-config:/etc/gitea
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '--spider', 'http://127.0.0.1:3000/api/healthz']
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+volumes:
+  forgejo-data:
+  forgejo-config:

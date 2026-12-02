@@ -36,3 +36,7 @@ NextCode is the proposed provider-independent source-code and version-management
 3. Develop independent NextCode services and integrate GitHub and the validated local backend.
 
 **Status:** Documentation and planning only; no NextCode service or local forge installation is claimed. See [factory architecture](https://github.com/human-centered-computing/nextlife-framework/blob/main/docs/software-factory-architecture.md).
+
+## Implemented local pilot: application source center
+
+NextCode now includes application-name source folders, validated committed-snapshot import tools and a Docker-based private Forgejo Git server. Local Git remains available without GitHub; explicit synchronization preserves divergent history. Existing repositories and original material are preserved. This changes the earlier independent-product-repository source layout. See [operations, commands and limitations](docs/OPERATIONS.md) and [import status](docs/import-status.json). Production deployment, NextID SSO and complete offline factory execution are not yet verified.

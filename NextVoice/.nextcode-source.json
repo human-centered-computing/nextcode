@@ -1,0 +1,8 @@
+{
+  "application": "NextVoice",
+  "sourceRepository": "git@github.com:human-centered-computing/nextvoice.git",
+  "sourceRevision": "e796dee3434ec32e299820d39aed14efdf751ed2",
+  "workingTreeWasDirty": false,
+  "importMode": "committed-snapshot",
+  "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
+}

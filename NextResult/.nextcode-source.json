@@ -1,0 +1,8 @@
+{
+  "application": "NextResult",
+  "sourceRepository": "git@github.com:human-centered-computing/nextresult.git",
+  "sourceRevision": "971ba1ba1393bf434d97e9da9191f6333cd63625",
+  "workingTreeWasDirty": false,
+  "importMode": "committed-snapshot",
+  "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
+}

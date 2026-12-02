@@ -1,0 +1,11 @@
+**/.DS_Store
+**/__pycache__/
+**/node_modules/
+**/target/
+**/.env
+**/.env.local
+**/.runtime/
+.nextcode-import-*/
+.runtime/
+backups/
+.env.server

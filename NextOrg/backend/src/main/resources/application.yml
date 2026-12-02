@@ -1,0 +1,36 @@
+server:
+  port: ${PORT:8101}
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  datasource:
+    url: ${NEXTORG_DATABASE_URL}
+    username: ${NEXTORG_DB_USER:nextorg}
+    password: ${NEXTORG_DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${NEXTORG_ISSUER_URI}
+          jwk-set-uri: ${NEXTORG_JWKS_URI}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+nextorg:
+  security:
+    audience: nextorg-api
+  institution-id: ${NEXTORG_INSTITUTION_ID}
+  catalog-path: ${NEXTORG_CATALOG_PATH}

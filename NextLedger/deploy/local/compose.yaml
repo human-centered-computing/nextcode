@@ -1,0 +1,41 @@
+name: nextledger-local
+x-node: &node
+  image: hcc/nextledger:local
+  build:
+    context: ../..
+    dockerfile: Dockerfile
+  user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+  read_only: true
+  tmpfs: ["/tmp"]
+  cap_drop: ["ALL"]
+  security_opt: ["no-new-privileges:true"]
+  restart: unless-stopped
+  stop_grace_period: 20s
+  environment:
+    LEDGER_RPC_PEERS: http://node0:26657,http://node1:26657,http://node2:26657,http://node3:26657
+services:
+  init:
+    image: hcc/nextledger:local
+    build:
+      context: ../..
+    profiles: [tools]
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+    entrypoint: [nextledger-lab]
+    command: [init, /lab]
+    volumes: ["./.runtime:/lab"]
+  node0:
+    <<: *node
+    volumes: ["./.runtime/nodes/node0:/node"]
+    ports: ["127.0.0.1:18213:8080", "127.0.0.1:28657:26657"]
+  node1:
+    <<: *node
+    volumes: ["./.runtime/nodes/node1:/node"]
+    ports: ["127.0.0.1:18214:8080", "127.0.0.1:28658:26657"]
+  node2:
+    <<: *node
+    volumes: ["./.runtime/nodes/node2:/node"]
+    ports: ["127.0.0.1:18215:8080", "127.0.0.1:28659:26657"]
+  node3:
+    <<: *node
+    volumes: ["./.runtime/nodes/node3:/node"]
+    ports: ["127.0.0.1:18216:8080", "127.0.0.1:28660:26657"]

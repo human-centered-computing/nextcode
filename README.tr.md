@@ -36,3 +36,7 @@ NextCode, NextLife'ın sağlayıcıdan bağımsız kaynak kod ve sürüm yöneti
 3. Bağımsız NextCode servisleri ve GitHub ile doğrulanmış yerel altyapı entegrasyonu.
 
 **Durum:** Planlama ve dokümantasyon. NextCode servisi veya yerel Git sunucusu henüz kurulmuş değildir. Bkz. [fabrika mimarisi](https://github.com/human-centered-computing/nextlife-framework/blob/main/docs/software-factory-architecture.md).
+
+## Uygulanan yerel pilot: merkezi uygulama kodları
+
+NextCode artık uygulama adına göre kod klasörleri, doğrulanan commit aktarım araçları ve Docker içinde özel Forgejo Git sunucusu içerir. GitHub olmadan yerel Git kullanılabilir; açıkça başlatılan eşitleme farklı geçmişleri korur. Eski depolar ve özgün içerik korunmuştur. Bu karar önceki bağımsız ürün deposu kod yerleşiminin yerine geçer. [İşletim, komutlar ve sınırlar](docs/OPERATIONS.md) ve [aktarım durumu](docs/import-status.json). Sunucu kurulumu, NextID SSO ve fabrikanın tamamen çevrimdışı çalışması henüz doğrulanmamıştır. Ayrıntılı işletim belgesi İngilizcedir.
