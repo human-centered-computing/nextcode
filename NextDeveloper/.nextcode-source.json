@@ -1,8 +1,8 @@
 {
   "application": "NextDeveloper",
   "sourceRepository": "git@github.com:human-centered-computing/nextdeveloper.git",
-  "sourceRevision": "380ae69eb356b42d9d8d61dae263fc292f95e316",
-  "workingTreeWasDirty": true,
+  "sourceRevision": "e93a62d3332f58852a1f8bfc2277993b475e0519",
+  "workingTreeWasDirty": false,
   "importMode": "committed-snapshot",
   "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
 }

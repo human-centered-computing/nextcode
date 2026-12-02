@@ -1,7 +1,7 @@
 {
   "application": "NextContribution",
   "sourceRepository": "git@github.com:human-centered-computing/nextcontribution.git",
-  "sourceRevision": "5040907523dcc743dbdb5c35394b4670554cf34d",
+  "sourceRevision": "72b6d89ea56ff4abee44cdebdfd72bfabb0f5917",
   "workingTreeWasDirty": false,
   "importMode": "committed-snapshot",
   "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."

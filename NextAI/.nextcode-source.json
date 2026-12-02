@@ -1,8 +1,8 @@
 {
   "application": "NextAI",
   "sourceRepository": "git@github.com:human-centered-computing/nextai.git",
-  "sourceRevision": "a4574ec09416e8555378b0242cf6461cf09daea4",
-  "workingTreeWasDirty": true,
+  "sourceRevision": "5e7b1a8c8d3a2b2c8ac399d75968e725ebc42bcf",
+  "workingTreeWasDirty": false,
   "importMode": "committed-snapshot",
   "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
 }

@@ -44,3 +44,7 @@ NextCode artık uygulama adına göre kod klasörleri, doğrulanan commit aktar�
 ## NextLife erişim güncellemesi
 
 Yerel NextLife menüsü ve NextID otomatik girişi bağlandı. `muratdelen` yönetici erişimi, NextCode yönetim paneli dahil gerçek tarayıcıda doğrulandı. Bu hâlâ yerel kurulumdur. Üçüncü taraf kaynaklar [NextOpenSource/Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core) altında, uygulama uyarlamaları NextCode içinde tutulur. [İşletim belgesi](docs/OPERATIONS.md).
+
+## Deployment
+
+[Kurulum rehberi](docs/DEPLOYMENT.tr.md)

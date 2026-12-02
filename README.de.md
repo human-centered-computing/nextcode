@@ -44,3 +44,7 @@ NextCode enthält jetzt Quellcodeordner nach Anwendungsnamen, validierte Commit-
 ## NextLife-Zugriff aktualisiert
 
 Das lokale NextLife-Menü und NextID-SSO sind verbunden. Der Administratorzugriff von `muratdelen` einschließlich der NextCode-Verwaltung wurde im Browser bestätigt. Dies bleibt eine lokale Bereitstellung. Drittanbieterquellen werden in [NextOpenSource/Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core) registriert; Anpassungen bleiben in NextCode. [Betrieb](docs/OPERATIONS.md).
+
+## Deployment
+
+[Installationsanleitung](docs/DEPLOYMENT.de.md)

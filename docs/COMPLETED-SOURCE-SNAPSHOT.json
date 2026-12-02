@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "applications": {
+    "nextai": "5e7b1a8c8d3a2b2c8ac399d75968e725ebc42bcf",
+    "nextdeveloper": "e93a62d3332f58852a1f8bfc2277993b475e0519",
+    "nextlife": "a79feac57d9cdce23347858b72e976e3a4d85956",
+    "nextcontribution": "72b6d89ea56ff4abee44cdebdfd72bfabb0f5917",
+    "nextledger": "808da19af93d66320c60814eef7e5b997653d3f8"
+  },
+  "sourcePolicy": "Completed Gemini work merged with existing source protections; original snapshot branches retained. Runtime secrets and data excluded."
+}

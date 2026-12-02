@@ -2,20 +2,20 @@
   {
     "status": "imported",
     "application": "NextAI",
-    "sourceRevision": "a4574ec09416e8555378b0242cf6461cf09daea4",
-    "files": 19
+    "sourceRevision": "5e7b1a8c8d3a2b2c8ac399d75968e725ebc42bcf",
+    "files": 33
   },
   {
     "status": "imported",
     "application": "NextContribution",
-    "sourceRevision": "5040907523dcc743dbdb5c35394b4670554cf34d",
-    "files": 52
+    "sourceRevision": "72b6d89ea56ff4abee44cdebdfd72bfabb0f5917",
+    "files": 58
   },
   {
     "status": "imported",
     "application": "NextDeveloper",
-    "sourceRevision": "380ae69eb356b42d9d8d61dae263fc292f95e316",
-    "files": 233
+    "sourceRevision": "e93a62d3332f58852a1f8bfc2277993b475e0519",
+    "files": 236
   },
   {
     "status": "imported",
@@ -32,14 +32,14 @@
   {
     "status": "imported",
     "application": "NextLedger",
-    "sourceRevision": "39dd370fcaad3c7c9bf9e21f60d84fdf5a4e35d9",
-    "files": 43
+    "sourceRevision": "808da19af93d66320c60814eef7e5b997653d3f8",
+    "files": 48
   },
   {
     "status": "imported",
     "application": "NextLife",
-    "sourceRevision": "df2917ff9d8c654aca2ffeeba82b4bbfa5553b84",
-    "files": 216
+    "sourceRevision": "a79feac57d9cdce23347858b72e976e3a4d85956",
+    "files": 223
   },
   {
     "status": "imported",
@@ -49,8 +49,8 @@
   },
   {
     "application": "NextOpenSource",
-    "status": "blocked",
-    "reason": "Upstream vendor archive contains symbolic links requiring separate review; specialist repository remains intact."
+    "status": "external-source-library",
+    "reason": "Reusable third-party sources remain in NextOpenSource/Core and are not duplicated into application source folders."
   },
   {
     "status": "imported",

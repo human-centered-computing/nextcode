@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextLedger — Kayıt Bütünlüğü ve Blok Zinciri Defteri</title>
+  <script>
+    (function () {
+      var baseEl = document.createElement('base');
+      baseEl.href = window.location.pathname.startsWith('/nextledger') ? '/nextledger/' : '/';
+      document.head.appendChild(baseEl);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="nl-shell">
+    <header class="nl-topbar" role="banner">
+      <button
+        type="button"
+        id="sidebar-toggle"
+        class="icon-button menu-toggle"
+        aria-label="Menüyü aç/kapat"
+        aria-pressed="false"
+      >
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <a id="portal-home-link" class="topbar-brand" href="/home" aria-label="NextLife Portal">
+        <img id="brand-logo" src="assets/logos/logo.svg" alt="NextLife" />
+        <span id="brand-fallback" class="brand hidden">
+          <span class="brand-mark">NL</span>
+          <span class="brand-copy">
+            <strong>NextLife</strong>
+            <small>NextLedger</small>
+          </span>
+        </span>
+      </a>
+
+      <nav class="top-actions" aria-label="Global actions">
+        <div class="language-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+          <button type="button" class="lang-btn" data-lang="ar">AR</button>
+        </div>
+        <div id="auth-controls" class="auth-controls"></div>
+      </nav>
+    </header>
+
+    <section class="nl-shell-body">
+      <div id="sidebar-backdrop" class="sidebar-backdrop hidden" aria-hidden="true"></div>
+
+      <aside id="nl-sidebar" class="nl-sidebar" aria-label="NextLife Modules">
+        <nav id="nextlife-modules" class="sidebar-nav" aria-label="NextLife Modules"></nav>
+      </aside>
+
+      <div class="nl-content" tabindex="-1">
+        <div class="nextdev-page">
+          <header class="hero">
+            <div class="hero-copy">
+              <p class="hero-kicker" data-i18n="mode">YEREL BLOK ZİNCİRİ PİLOTU</p>
+              <h1>NextLedger</h1>
+              <span class="hero-subtitle" data-i18n="subtitle">Kayıt bütünlüğü, düğümler arasında ortak. Dört doğrulayıcı, ayrı anahtarlar ve yerel veri alanları.</span>
+            </div>
+            <button type="button" id="hero-refresh" class="hero-action" data-i18n="btnRefresh">Yenile</button>
+          </header>
+
+          <section class="disclosure-alert" role="status" aria-live="polite">
+            <strong data-i18n="disclosureLabel">PİLOT BİLDİRİMİ</strong>
+            <span data-i18n="disclosure">
+              Sentetik yerel ağ. Dört düğüm aynı bilgisayarda çalışır; kurumsal bağımsızlık ve üretime hazır olma doğrulanmamıştır. Makbuz bütünlüğü kaydeder; kaynak doğruluğunu veya insani faydayı kanıtlamaz.
+            </span>
+          </section>
+
+          <nav class="tabs" role="tablist" aria-label="NextLedger Sections">
+            <button type="button" class="tab-btn active" data-tab="validators" role="tab" aria-selected="true" data-i18n="tabValidators">Ağ ve Doğrulayıcılar</button>
+            <button type="button" class="tab-btn" data-tab="applications" role="tab" aria-selected="false" data-i18n="tabApps">Kayıtlı Uygulamalar ve İşlemler</button>
+            <button type="button" class="tab-btn" data-tab="governance" role="tab" aria-selected="false" data-i18n="tabGov">Yönetişim ve Bütünlük İlkeleri</button>
+          </nav>
+
+          <section class="metrics" id="summary-strip" aria-label="NextLedger network metrics"></section>
+
+          <div id="feedback-toast" class="toast hidden" role="alert"></div>
+
+          <!-- TAB 1: VALIDATORS & NETWORK -->
+          <main id="tab-validators" class="panel card" role="main">
+            <div class="section-head" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+              <div>
+                <h2 style="margin:0;" data-i18n="validatorsTitle">Doğrulayıcı Düğümler (CometBFT BFT Kümesi)</h2>
+                <p class="muted" style="margin:4px 0 0 0;">
+                  <span data-i18n="refreshLabel">Son güncelleme:</span> <strong id="updated-time">—</strong> · <span data-i18n="autoRefresh">Her 5 saniyede otomatik yenilenir</span>
+                </p>
+              </div>
+              <span id="quorum-pill" class="nct-pill pending">3 / 4 Quorum</span>
+            </div>
+            <div id="validators-grid" class="nl-validators-grid"></div>
+          </main>
+
+          <!-- TAB 2: REGISTERED APPLICATIONS & RECEIPTS -->
+          <section id="tab-applications" class="panel card hidden">
+            <div class="section-head" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+              <div>
+                <h2 style="margin:0;" data-i18n="appsTitle">Kayıtlı Kaynak Uygulamalar ve Zincir İşlemleri</h2>
+                <p class="muted" style="margin:4px 0 0 0;" data-i18n="appsHint">
+                  NextLedger ağına kanıt özeti (anchor) yazma yetkisi olan uygulamalar ve işlenen toplam işlem sayısı.
+                </p>
+              </div>
+              <a href="/nextcontribution/" class="btn btn-primary">NextContribution'ı Aç →</a>
+            </div>
+            <div id="apps-content"></div>
+          </section>
+
+          <!-- TAB 3: GOVERNANCE & INTEGRITY -->
+          <section id="tab-governance" class="panel card hidden">
+            <h2 style="margin-top:0;" data-i18n="govTitle">NextLedger Yönetişim ve Bütünlük İlkeleri</h2>
+            <div id="governance-grid" class="nct-gov-grid"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

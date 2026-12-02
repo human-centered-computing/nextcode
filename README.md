@@ -44,3 +44,7 @@ NextCode now includes application-name source folders, validated committed-snaps
 ## NextLife access update
 
 The local NextLife menu and NextID SSO are now connected. `muratdelen` administrator access was verified in the real browser, including the NextCode administration panel. This remains a local deployment. Third-party source is registered in [NextOpenSource/Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core); application adaptations stay in NextCode. See [operations](docs/OPERATIONS.md).
+
+## Deployment
+
+[Deployment guide](docs/DEPLOYMENT.md)
