@@ -44,3 +44,7 @@ NextCode هو مكوّن NextLife المقترح والمستقل عن المز�
 ## تحديث الوصول عبر NextLife
 
 تم ربط قائمة NextLife المحلية بتسجيل الدخول الموحد عبر NextID. تم التحقق في المتصفح من صلاحيات `muratdelen` الإدارية ولوحة إدارة NextCode. يظل هذا تثبيتاً محلياً. تسجل مصادر الأطراف الخارجية في [NextOpenSource/Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core) وتبقى تعديلات التطبيقات داخل NextCode. [دليل التشغيل](docs/OPERATIONS.md).
+
+## Deployment
+
+[Deployment overview](docs/DEPLOYMENT.ar.md)
