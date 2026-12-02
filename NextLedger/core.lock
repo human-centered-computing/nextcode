@@ -1,0 +1,5 @@
+CORE_REPOSITORY=https://github.com/cometbft/cometbft.git
+CORE_TAG=v0.40.0
+CORE_COMMIT=0880b4d378f347ab16e54ec677ff50d803f37d62
+CORE_TREE=083ecc3cf413b6333ffe47c2b0ce1d91ce84a259
+CORE_CATALOG=https://github.com/human-centered-computing/nextopensource/tree/main/Core/NextLedger-Core

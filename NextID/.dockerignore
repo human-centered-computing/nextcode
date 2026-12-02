@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+.nextid-core
+.nextid-core.tmp.*
+**/target
+*.log
+
+.institution-build
+**/__pycache__

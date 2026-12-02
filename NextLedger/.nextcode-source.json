@@ -1,0 +1,8 @@
+{
+  "application": "NextLedger",
+  "sourceRepository": "git@github.com:human-centered-computing/nextledger.git",
+  "sourceRevision": "39dd370fcaad3c7c9bf9e21f60d84fdf5a4e35d9",
+  "workingTreeWasDirty": false,
+  "importMode": "committed-snapshot",
+  "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
+}

@@ -1,0 +1,8 @@
+{
+  "application": "NextOrg",
+  "sourceRepository": "git@github.com:human-centered-computing/nextorg.git",
+  "sourceRevision": "6cf8c2656944c60586d80197e7936848ea1815e9",
+  "workingTreeWasDirty": false,
+  "importMode": "committed-snapshot",
+  "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
+}

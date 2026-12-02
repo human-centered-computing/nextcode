@@ -36,3 +36,11 @@ NextCode ist die vorgeschlagene anbieterunabhängige Komponente von NextLife zur
 3. Unabhängige NextCode-Dienste entwickeln und GitHub und das validierte lokale Backend integrieren.
 
 **Status:** Nur Dokumentation und Planung; kein NextCode-Dienst und keine lokale Forge-Installation werden behauptet. Siehe [Fabrikarchitektur](https://github.com/human-centered-computing/nextlife-framework/blob/main/docs/software-factory-architecture.md).
+
+## Implementierter lokaler Pilot: zentraler Anwendungscode
+
+NextCode enthält jetzt Quellcodeordner nach Anwendungsnamen, validierte Commit-Importwerkzeuge und einen privaten Forgejo-Git-Server in Docker. Lokales Git funktioniert ohne GitHub; ausdrücklich gestartete Synchronisierung bewahrt abweichende Historien. Bestehende Repositories und Originalmaterial bleiben erhalten. Diese Entscheidung ersetzt die bisherige unabhängige Quellcodeablage. [Betrieb, Befehle und Grenzen](docs/OPERATIONS.md) und [Importstatus](docs/import-status.json). Serverbereitstellung, NextID-SSO und vollständig offline arbeitende Fabrik sind noch nicht verifiziert. Die ausführliche Betriebsanleitung ist Englisch.
+
+## NextLife-Zugriff aktualisiert
+
+Das lokale NextLife-Menü und NextID-SSO sind verbunden. Der Administratorzugriff von `muratdelen` einschließlich der NextCode-Verwaltung wurde im Browser bestätigt. Dies bleibt eine lokale Bereitstellung. Drittanbieterquellen werden in [NextOpenSource/Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core) registriert; Anpassungen bleiben in NextCode. [Betrieb](docs/OPERATIONS.md).

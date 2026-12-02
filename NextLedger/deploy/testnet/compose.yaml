@@ -1,0 +1,49 @@
+name: nextledger-pilot
+x-validator: &validator
+  image: nextledger-cometbft:0.40.0-lab
+  user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+  read_only: true
+  tmpfs: ["/tmp"]
+  cap_drop: ["ALL"]
+  security_opt: ["no-new-privileges:true"]
+  restart: "no"
+  networks: [lab]
+  command: ["start", "--home", "/node", "--proxy_app", "persistent_kvstore", "--rpc.laddr", "tcp://0.0.0.0:26657", "--rpc.unsafe=false", "--p2p.pex=false"]
+services:
+  init:
+    image: nextledger-cometbft:0.40.0-lab
+    build:
+      context: .
+      dockerfile: Dockerfile
+    profiles: ["tools"]
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        umask 077
+        if [ -e /lab/nodes ]; then
+          echo "Existing lab state: refuse to overwrite. Use a new lab or archive state manually." >&2
+          exit 1
+        fi
+        cometbft --home /lab/.init testnet --v 4 --o /lab/nodes --populate-persistent-peers --hostname-prefix node
+    volumes: ["./.runtime:/lab"]
+    networks: [lab]
+  node0:
+    <<: *validator
+    volumes: ["./.runtime/nodes/node0:/node"]
+    ports: ["127.0.0.1:27657:26657"]
+  node1:
+    <<: *validator
+    volumes: ["./.runtime/nodes/node1:/node"]
+    ports: ["127.0.0.1:27658:26657"]
+  node2:
+    <<: *validator
+    volumes: ["./.runtime/nodes/node2:/node"]
+    ports: ["127.0.0.1:27659:26657"]
+  node3:
+    <<: *validator
+    volumes: ["./.runtime/nodes/node3:/node"]
+    ports: ["127.0.0.1:27660:26657"]
+networks:
+  lab:
+    driver: bridge

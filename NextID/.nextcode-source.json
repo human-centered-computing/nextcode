@@ -1,0 +1,8 @@
+{
+  "application": "NextID",
+  "sourceRepository": "https://github.com/human-centered-computing/nextid.git",
+  "sourceRevision": "23f4955abd2c41c11bab84857bbcfaf5940a0838",
+  "workingTreeWasDirty": false,
+  "importMode": "committed-snapshot",
+  "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "status": "imported",
+    "application": "NextAI",
+    "sourceRevision": "a4574ec09416e8555378b0242cf6461cf09daea4",
+    "files": 19
+  },
+  {
+    "status": "imported",
+    "application": "NextContribution",
+    "sourceRevision": "5040907523dcc743dbdb5c35394b4670554cf34d",
+    "files": 52
+  },
+  {
+    "status": "imported",
+    "application": "NextDeveloper",
+    "sourceRevision": "380ae69eb356b42d9d8d61dae263fc292f95e316",
+    "files": 233
+  },
+  {
+    "status": "imported",
+    "application": "NextHuman",
+    "sourceRevision": "9e8bf941a62f06739a6d0d9054d75d80708a22bd",
+    "files": 18
+  },
+  {
+    "status": "imported",
+    "application": "NextID",
+    "sourceRevision": "23f4955abd2c41c11bab84857bbcfaf5940a0838",
+    "files": 52
+  },
+  {
+    "status": "imported",
+    "application": "NextLedger",
+    "sourceRevision": "39dd370fcaad3c7c9bf9e21f60d84fdf5a4e35d9",
+    "files": 43
+  },
+  {
+    "status": "imported",
+    "application": "NextLife",
+    "sourceRevision": "df2917ff9d8c654aca2ffeeba82b4bbfa5553b84",
+    "files": 216
+  },
+  {
+    "status": "imported",
+    "application": "NextLog",
+    "sourceRevision": "efc547a0822d7206f1096beb54cc3ac8e50972fc",
+    "files": 64
+  },
+  {
+    "application": "NextOpenSource",
+    "status": "blocked",
+    "reason": "Upstream vendor archive contains symbolic links requiring separate review; specialist repository remains intact."
+  },
+  {
+    "status": "imported",
+    "application": "NextOrg",
+    "sourceRevision": "6cf8c2656944c60586d80197e7936848ea1815e9",
+    "files": 33
+  },
+  {
+    "status": "imported",
+    "application": "NextProject",
+    "sourceRevision": "c2d1bd042175e9dc1edcd9ecfbbeffbd1b3c9a80",
+    "files": 20
+  },
+  {
+    "status": "imported",
+    "application": "NextResult",
+    "sourceRevision": "971ba1ba1393bf434d97e9da9191f6333cd63625",
+    "files": 28
+  },
+  {
+    "status": "imported",
+    "application": "NextRole",
+    "sourceRevision": "d3c088cb93166e9e52325a1330db03f26eb72a57",
+    "files": 16
+  },
+  {
+    "status": "imported",
+    "application": "NextSupport",
+    "sourceRevision": "08e0e19780b1e53a7ed8994376c0dc0a7cea5b75",
+    "files": 14
+  },
+  {
+    "status": "imported",
+    "application": "NextVoice",
+    "sourceRevision": "e796dee3434ec32e299820d39aed14efdf751ed2",
+    "files": 61
+  }
+]

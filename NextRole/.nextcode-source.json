@@ -1,0 +1,8 @@
+{
+  "application": "NextRole",
+  "sourceRepository": "git@github.com:human-centered-computing/nextrole.git",
+  "sourceRevision": "d3c088cb93166e9e52325a1330db03f26eb72a57",
+  "workingTreeWasDirty": false,
+  "importMode": "committed-snapshot",
+  "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
+}

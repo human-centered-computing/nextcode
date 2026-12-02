@@ -1,0 +1,10 @@
+# Local synthetic test data and keys; never commit
+deploy/testnet/.runtime/
+deploy/testnet/.env
+__pycache__/
+*.pyc
+# Independent application lab: private keys, API credentials and node state
+.runtime/
+deploy/local/.runtime/
+deploy/local/.env
+app/nextledger-*

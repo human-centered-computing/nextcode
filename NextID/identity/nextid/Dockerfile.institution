@@ -1,0 +1,9 @@
+# syntax=docker/dockerfile:1
+ARG PRODUCT_IMAGE=nextid:26.8.2-local
+FROM ${PRODUCT_IMAGE}
+LABEL org.opencontainers.image.source="https://github.com/human-centered-computing/nextid" \
+      org.nextlife.configuration.source="human-centered-computing/nextconfig/harran.edu.tr/NextID"
+COPY --from=institution --chown=1000:0 /themes/nextid/ /opt/keycloak/themes/nextid/
+COPY --from=institution --chown=1000:0 /realm/ /opt/keycloak/data/import/
+COPY --from=institution --chown=1000:0 /configuration-source.json /opt/keycloak/conf/configuration-source.json
+CMD ["start", "--optimized", "--import-realm"]

@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.nextid-core/
+.nextid-core.tmp.*
+*.jar
+**/target/
+*.log
+
+.institution-build/
+
+/LOCAL-RUN.txt

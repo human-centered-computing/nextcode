@@ -1,0 +1,32 @@
+name: NextLedger synthetic four-validator testnet
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  testnet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: deploy/testnet
+    steps:
+      - uses: actions/checkout@v4
+      - name: Static checks
+        run: |
+          bash -n lab.sh
+          python3 -m py_compile check_genesis.py smoke.py
+          docker compose config --quiet
+          grep -F "$(sed -n 's/^CORE_COMMIT=//p' ../../core.lock)" Dockerfile
+      - name: Pinned source build and init
+        run: bash lab.sh init
+      - name: Start four synthetic validators
+        run: bash lab.sh up
+      - name: Synthetic fault and recovery checks
+        run: bash lab.sh test
+      - name: Diagnostics
+        if: failure()
+        run: docker compose ps && docker compose logs --tail=100 node0 node1 node2 node3
+      - name: Stop synthetic network
+        if: always()
+        run: bash lab.sh stop
