@@ -19,8 +19,11 @@ AI assistance: Codex prepared the source-center tools, routing changes, migratio
   with zero configured-pattern findings. This is not a full vulnerability or license audit.
 - NextCode tools: 3 tests passed (path/symlink rejection, snapshot isolation/permissions/blocked-file atomicity,
   equal/ahead/diverged history classification).
-- NextDeveloper: Maven verify passed, 39 tests (14 core + 25 service); Python 27 tests passed;
+- Original NextDeveloper working directory: Maven verify passed, 39 tests (14 core + 25 service),
+  including 3 uncommitted Gemini gateway tests; Python 27 tests passed;
   JavaScript syntax and changed Python module compilation passed.
+- Canonical `nextcode/NextDeveloper` folder: Maven verify independently passed, 36 tests
+  (14 core + 22 service). The uncommitted gateway tests were correctly excluded from this snapshot.
 - 14 committed application snapshots imported; see import-status.json and each application's source manifest.
   NextOpenSource's large vendor archive contains symbolic links and was left for separate review.
 - Existing uncommitted Gemini work remains in the original directories, excluded from snapshot commits.
