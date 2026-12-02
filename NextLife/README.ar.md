@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[Deployment guide](docs/DEPLOYMENT.ar.md)** - NextCode central source / NextConfig institution configuration.
+
 > يبقى التنفيذ ومشروع Compose المحلي حاليًا في إطار العمل؛ ويُعد نقل المصدر والتحقق منه عملاً منفصلاً. لا يدّعي هذا المستودع وجود نشر عامل.
 >
 > [المواصفات المصدرية](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextLife/README.ar.md)
@@ -45,6 +47,6 @@ The responsible selector prefers the current assignment, then the original submi
 
 Run the existing NextVoice API/UI and NextLife portal Docker services; this workspace does not require a separate database or identity service. Reproducible local acceptance is provided by NextConfig `scripts/check-nextvoice-response.py`.
 
-## Deployment
+## تكامل إدارة NextAI
 
-[Deployment overview](https://github.com/human-centered-computing/nextcode/blob/main/docs/DEPLOYMENT.ar.md)
+تدير صفحة `/nextai` أقسام Providers وModels وConnections عبر واجهة NextAI المستقلة. تتطلب القراءة `nextai.view` والتعديلات والاختبارات `nextai.manage` مع نطاق المؤسسة. تستخدم اللغات الإنجليزية والتركية والألمانية والعربية محدد اللغة المشترك واتجاه RTL للعربية. حُفظت مساعدة الرد الحالية. توجد تعليمات التشغيل وعقد البوابة في وثيقة معمارية NextAI.

@@ -1,8 +1,8 @@
 {
   "application": "NextLife",
   "sourceRepository": "git@github.com:human-centered-computing/nextlife.git",
-  "sourceRevision": "df2917ff9d8c654aca2ffeeba82b4bbfa5553b84",
-  "workingTreeWasDirty": true,
+  "sourceRevision": "a79feac57d9cdce23347858b72e976e3a4d85956",
+  "workingTreeWasDirty": false,
   "importMode": "committed-snapshot",
   "history": "Original Git history remains in sourceRepository; this is a snapshot, not a history merge."
 }

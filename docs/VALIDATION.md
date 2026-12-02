@@ -47,3 +47,22 @@ synthetic factory baseline, approval/revision binding and Docker false-positive 
   eea4b0052f24f5ee986b46c00ebf30bdbbf654cb. Source build/security/production review remains pending.
 - These observations supersede the earlier pending-local-SSO statement only; remote server deployment,
   independent backup restore and full offline specialist workflow remain unverified.
+
+## Completed Gemini source integration
+
+All six original repositories were saved on feat/gemini-complete-20261202 after configured-pattern
+secret scans passed with zero findings. Merged application commits are recorded in COMPLETED-SOURCE-SNAPSHOT.json.
+Existing main-branch role/audience/subject checks, authenticated factory ingestion, ledger anchors and
+health discovery were preserved while incorporating the completed AI/provider and native interface changes.
+
+- NextAI: 23 Java tests and 4 CLI-worker tests passed.
+- NextDeveloper: merged Java verification passed (14 core + 28 service tests); canonical NextCode verification passed.
+- NextLife: merged 85 UI tests passed; production build passed with an existing 22-byte CSS budget warning.
+- NextContribution: 12 tests passed, including approval-role, impersonation and self-approval rejection.
+- NextLedger: go test ./... passed from app/; native JavaScript syntax check passed.
+- Source preparation: 2 resolver tests, clean temporary-directory preparation and NextID prebuilt-image
+  Compose model checks passed. Merged gateway syntax passed in an isolated container using synthetic TLS.
+
+The code and deployment configuration are saved, not automatically deployed onto the existing services.
+New-server DNS/TLS, model files/provider credentials, data restoration, full source builds on the destination
+and production acceptance remain operator work. Ongoing changes after this frozen snapshot are not included.
