@@ -1,0 +1,20 @@
+services:
+  forgejo:
+    environment:
+      FORGEJO__server__ROOT_URL: https://nextlife.harran.edu.tr/nextcode/
+      FORGEJO__server__DOMAIN: nextlife.harran.edu.tr
+      FORGEJO__oauth2_client__ENABLE_AUTO_REGISTRATION: 'true'
+      FORGEJO__oauth2_client__USERNAME: nickname
+      FORGEJO__oauth2_client__ACCOUNT_LINKING: disabled
+      SSL_CERT_FILE: /etc/ssl/certs/nextid-local.crt
+    volumes:
+      - ${NEXTCODE_NEXTID_CA_FILE:?Set the trusted NextID CA certificate}:/etc/ssl/certs/nextid-local.crt:ro
+    networks:
+      default: null
+      ingress:
+        aliases:
+          - hcc-nextcode
+networks:
+  ingress:
+    external: true
+    name: hcc-harran-ingress

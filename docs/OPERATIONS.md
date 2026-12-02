@@ -83,3 +83,34 @@ is stopped, encrypt the backup outside this checkout, and test restoration into 
 before a production rollout. Same-disk Docker storage is not an independent disaster-recovery backup.
 
 References: [Forgejo Docker installation](https://forgejo.org/docs/latest/admin/installation/docker/).
+
+## Approved NextLife / NextID integration (local)
+
+Use `compose.nextlife.yaml` together with `compose.yaml`, setting `NEXTCODE_NEXTID_CA_FILE` to the
+trusted institution NextID certificate. Both published ports remain loopback-only. The institution
+Docker ingress network supplies `hcc-nextcode` to the existing local TLS gateway; certificate validation
+remains enabled. The public root URL is `https://nextlife.harran.edu.tr/nextcode/` in this local domain setup.
+
+Run `python3.10 tools/configure_nextid.py --config-root ../nextconfig` only as an authorized institution
+operator. This creates/updates the confidential `nextcode-web` client and maps signed realm roles to
+`nextcode_roles`. Only `muratdelen` receives `NEXTCODE_SUPERADMIN` from this tool; no other user is promoted.
+The Forgejo NextID source maps that role to site administrator and the organization's Owners team.
+Existing passwords, MFA and user profiles are not reset. First-login account creation is enabled for
+NextID-authenticated users; they gain no private organization/repository membership without an assigned
+trusted role/team mapping. Email-based automatic account linking is disabled.
+
+The menu uses the healthy module registry. `/nextcode` starts NextID SSO and returns to Forgejo; no
+NextID access tokens or SSH private keys are embedded in menu links. Existing local bootstrap identity
+remains available for institution-controlled recovery; its credentials stay in ignored `.runtime/`.
+Verified in Chrome: NextLife displayed NextCode, Murat DELEN / Super Administrator; clicking NextCode
+opened the signed-in `muratdelen` dashboard without password entry and the administrator panel loaded.
+This is a local deployment using institution domains, not evidence of a remote server deployment.
+
+## Open-source source of truth
+
+Reusable third-party source belongs in
+[NextOpenSource/Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core),
+not inside NextCode application snapshots. NextCode/Forgejo's pinned upstream is registered at
+`Core/NextCode-Core/source`; application-specific integration code remains here. Existing Keycloak and
+CometBFT registrations are retained. Review provenance, original license/notices, exact commit and
+security/build evidence before reuse. Presence in Core alone is not approval or evidence of safety.

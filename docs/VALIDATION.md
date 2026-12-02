@@ -32,3 +32,18 @@ Not validated: production server access/TLS/DNS, NextID SSO, independent backup 
 availability, every imported application's build from its new location, live factory reconfiguration,
 complete offline specialist workflow or independent human release approval. The previously identified
 synthetic factory baseline, approval/revision binding and Docker false-positive checks remain follow-up work.
+
+## NextLife / NextID local integration update
+
+- Local NextCode menu and quick-access entry verified through trusted HTTPS and the real Chrome UI.
+- Existing muratdelen identity: 288 realm roles and 58 client roles across 6 clients reconciled;
+  NEXTCODE_SUPERADMIN was then explicitly added for the trusted NextCode administrator mapping.
+- Clicking NextCode reused NextID SSO, created the matching muratdelen Forgejo account and opened
+  the administrator dashboard without entering or resetting a password. MFA remained unchanged.
+- NextCode stays on loopback host ports; ingress uses the existing institution Docker network.
+- NextDeveloper in the canonical NextCode folder passed Maven verify after the Core source-policy update.
+- NextCode tool tests: 3 passed; identity configuration script compiled; Compose overlay validation passed.
+- Forgejo upstream v17.0.2 is registered in NextOpenSource/Core/NextCode-Core at exact commit
+  eea4b0052f24f5ee986b46c00ebf30bdbbf654cb. Source build/security/production review remains pending.
+- These observations supersede the earlier pending-local-SSO statement only; remote server deployment,
+  independent backup restore and full offline specialist workflow remain unverified.
