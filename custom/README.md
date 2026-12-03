@@ -16,3 +16,6 @@ Deploy using the NextConfig frontend apply helper; it reuses the existing Compos
 project and mounts these files without changing databases, upstream versions or
 SSO settings. The rootless image is pinned to the registered Core release; this
 change does not rebuild or modify upstream source.
+
+Navigation update: NextLife module registry (`/api/modules`) feeds the left panel.
+Core navigation links remain in the original navbar. Only its logo image changes.
