@@ -8,7 +8,9 @@ services:
       FORGEJO__oauth2_client__ACCOUNT_LINKING: disabled
       SSL_CERT_FILE: /etc/ssl/certs/nextid-local.crt
     volumes:
+      - ${NEXTDESIGN_FORGEJO_HEADER:-./custom/templates/custom/header.tmpl}:/var/lib/gitea/custom/templates/custom/header.tmpl:ro
       - ${NEXTCODE_NEXTID_CA_FILE:?Set the trusted NextID CA certificate}:/etc/ssl/certs/nextid-local.crt:ro
+      - ./custom/public/assets/js/nextlife-shell.js:/var/lib/gitea/custom/public/assets/js/nextlife-shell.js:ro
     networks:
       default: null
       ingress:
