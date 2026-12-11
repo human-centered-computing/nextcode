@@ -2,6 +2,10 @@
 
 # NextCode
 
+![شخصان يقارنان رسومات التعديلات المحلية بالدفاتر المنشورة.](assets/module-cover.jpg)
+
+[سير العمل والخوارزمية (بالإنجليزية)](docs/WORKFLOW.md)
+
 > تم إعداد هذا المستودع الخاص استنادًا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
 >
 > [المواصفات المصدرية](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextCode/README.ar.md) · [التخطيط والتحليل](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCode)
