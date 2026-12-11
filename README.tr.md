@@ -2,6 +2,8 @@
 
 # NextCode
 
+![İki kişi yerel değişiklik çizimlerini yayımlanmış kayıt defterleriyle karşılaştırıyor.](assets/module-cover.jpg)
+
 [İş akışı ve algoritma](docs/WORKFLOW.tr.md)
 
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.

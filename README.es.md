@@ -2,6 +2,8 @@
 
 # NextCode
 
+![Dos personas comparan bocetos de cambios locales con cuadernos publicados.](assets/module-cover.jpg)
+
 [Flujo de trabajo y algoritmo (inglés)](docs/WORKFLOW.md)
 
 El inglés es la referencia y el idioma predeterminado de la documentación. Los comandos y las rutas no cambian al traducir el texto.

@@ -2,6 +2,8 @@
 
 # NextCode
 
+![Zwei Personen vergleichen lokale Entwurfsskizzen mit veröffentlichten Aufzeichnungen.](assets/module-cover.jpg)
+
 [Ablauf und Algorithmus (Englisch)](docs/WORKFLOW.md)
 
 > Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.

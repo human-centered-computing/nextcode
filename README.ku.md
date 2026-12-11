@@ -2,6 +2,8 @@
 
 # NextCode
 
+![Du kes xêzikên guhertinên herêmî bi defterên weşandî re didin ber hev.](assets/module-cover.jpg)
+
 [Herikîna kar û algorîtma (Îngilîzî)](docs/WORKFLOW.md)
 
 Îngilîzî zimanê bingehîn û çavkaniya belgeyan e. Di wergeran de rê û ferman nayên guhertin.
