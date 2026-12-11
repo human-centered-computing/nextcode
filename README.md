@@ -2,6 +2,8 @@
 
 # NextCode
 
+[Workflow and algorithm](docs/WORKFLOW.md)
+
 > This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
 >
 > [Source specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextCode/README.md) · [Planning and analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCode)
