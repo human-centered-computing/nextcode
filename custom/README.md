@@ -19,3 +19,21 @@ change does not rebuild or modify upstream source.
 
 Navigation update: NextLife module registry (`/api/modules`) feeds the left panel.
 Core navigation links remain in the original navbar. Only its logo image changes.
+
+## Private analysis panel
+
+The native repository file workspace has a collapsed **Private analyses**
+section. Until a scoped backend is connected, it only explains that access is
+unavailable. It adds no route, action, request, credentials, or draft storage,
+and does not read analysis data from the URL, page attributes, or browser
+storage. Native Git and repository forms are unchanged.
+
+The renderer can display a bounded fixture record as literal text when the
+expected institution and workspace match the response. That comparison is a
+display check, not authorization. Before connecting content, a trusted backend
+must verify the signed identity, tenant, project and specific permissions.
+NextDeveloper's institutional database remains canonical for analyses,
+versions, and review. A future scoped read/draft flow may appear here, without
+copying records into Git or Forgejo or syncing to GitHub. Export remains an
+explicit, separately authorized decision in NextDeveloper on exact reviewed
+bytes and an approved destination; this panel cannot export.
