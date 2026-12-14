@@ -32,3 +32,13 @@ This documentation change does not claim a runtime check or a deployment.
 - [Operations](OPERATIONS.md)
 - [Deployment](DEPLOYMENT.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
+
+### Exact revision for the canonical NextCode source workspace
+
+The existing `tools/sync_git.py publish` command is narrowly for code feature branches
+on the canonical NextCode source repository, not analysis export or arbitrary institution
+repositories. It requires the explicitly reviewed 40-character local commit via
+`--reviewed-revision`, verifies both effective remote URLs, and pushes the exact commit
+without force. A different origin, changed local revision, unavailable remote or
+divergent history does not grant permission to continue. Saving locally still needs
+neither a GitHub account nor an origin.
