@@ -1,0 +1,29 @@
+# NextLife local installation; use together with compose.yaml.
+# Requires the existing, already provisioned NextID source and both explicit
+# Forgejo volumes. This overlay does not create or recover users or roles.
+services:
+  forgejo:
+    ports: !reset []
+    environment:
+      FORGEJO__server__ROOT_URL: "http://nextlife.localhost/nextcode/"
+      FORGEJO__server__DOMAIN: "nextlife.localhost"
+      FORGEJO__server__START_SSH_SERVER: "false"
+      FORGEJO__service__DISABLE_REGISTRATION: "true"
+      FORGEJO__service__REQUIRE_SIGNIN_VIEW: "true"
+      FORGEJO__oauth2_client__ENABLE_AUTO_REGISTRATION: "false"
+      FORGEJO__oauth2_client__ACCOUNT_LINKING: "disabled"
+    networks:
+      default: !reset null
+      localhost_stack:
+        aliases: [hcc-nextcode]
+volumes:
+  forgejo-data:
+    external: true
+    name: ${NEXTCODE_LOCAL_DATA_VOLUME:?Set the verified existing Forgejo data volume}
+  forgejo-config:
+    external: true
+    name: ${NEXTCODE_LOCAL_CONFIG_VOLUME:?Set the verified existing Forgejo config volume}
+networks:
+  localhost_stack:
+    external: true
+    name: ${HCC_INGRESS_NETWORK:?Set the verified local NextLife Docker network}
